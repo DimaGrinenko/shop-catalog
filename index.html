@@ -1,0 +1,280 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Aroma House — Специальный кофе</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,600;1,400&family=Outfit:wght@300;400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <div class="bg-mesh" aria-hidden="true">
+    <div class="bg-mesh__orb bg-mesh__orb--1"></div>
+    <div class="bg-mesh__orb bg-mesh__orb--2"></div>
+    <div class="bg-mesh__orb bg-mesh__orb--3"></div>
+  </div>
+
+  <header class="header">
+    <div class="container header__inner">
+      <a href="#" class="logo">
+        <span class="logo__icon" aria-hidden="true">☕</span>
+        <span class="logo__text">Aroma House</span>
+      </a>
+      <nav class="nav" aria-label="Основная навигация">
+        <a href="#" class="nav__link nav__link--active">Каталог</a>
+        <a href="#" class="nav__link">О нас</a>
+        <a href="#" class="nav__link">Доставка</a>
+      </nav>
+      <button class="btn btn--ghost btn--cart" type="button" aria-label="Корзина">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true">
+          <path d="M6 6h15l-1.5 9h-12z"/><path d="M6 6L5 3H2"/><circle cx="9" cy="20" r="1"/><circle cx="18" cy="20" r="1"/>
+        </svg>
+        <span class="btn--cart__badge">2</span>
+      </button>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="container hero__inner">
+        <p class="hero__eyebrow">Обжарка каждые 48 часов</p>
+        <h1 class="hero__title">
+          Кофе, который
+          <span class="gradient-text">раскрывается</span>
+          с первого глотка
+        </h1>
+        <p class="hero__desc">
+          Отборные зёрна из Эфиопии, Колумбии и Бразилии.
+          Доставка по всей России за 2–3 дня.
+        </p>
+        <div class="hero__actions">
+          <a href="#catalog" class="btn btn--primary">Смотреть каталог</a>
+          <a href="#" class="btn btn--outline">Подобрать вкус</a>
+        </div>
+        <ul class="hero__stats" aria-label="Преимущества">
+          <li class="hero__stat">
+            <strong>48+</strong>
+            <span>сортов</span>
+          </li>
+          <li class="hero__stat">
+            <strong>4.9</strong>
+            <span>рейтинг</span>
+          </li>
+          <li class="hero__stat">
+            <strong>12k</strong>
+            <span>клиентов</span>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <section class="catalog" id="catalog" aria-labelledby="catalog-title">
+      <div class="container">
+        <header class="catalog__header">
+          <div class="catalog__header-text">
+            <p class="catalog__eyebrow">Популярное</p>
+            <h2 class="catalog__title" id="catalog-title">Наша коллекция</h2>
+            <p class="catalog__subtitle">Каждый сорт — отдельная история вкуса и аромата</p>
+          </div>
+          <div class="catalog__filters" role="group" aria-label="Фильтр по типу обжарки">
+            <button class="filter-btn filter-btn--active" type="button">Все</button>
+            <button class="filter-btn" type="button">Светлая</button>
+            <button class="filter-btn" type="button">Средняя</button>
+            <button class="filter-btn" type="button">Тёмная</button>
+          </div>
+        </header>
+
+        <div class="catalog__grid">
+          <article class="card" style="--delay: 0.05s">
+            <div class="card__badge">Хит</div>
+            <div class="card__image-wrap">
+              <img class="card__image" src="https://images.unsplash.com/photo-1559056199-641a0ac8b55e?w=600&q=80" alt="Эфиопия Yirgacheffe" width="600" height="600" loading="lazy">
+              <div class="card__overlay">
+                <button class="btn btn--primary btn--sm card__btn" type="button">В корзину</button>
+              </div>
+            </div>
+            <div class="card__body">
+              <div class="card__meta">
+                <span class="card__origin">Эфиопия</span>
+                <span class="card__roast card__roast--light">Светлая</span>
+              </div>
+              <h3 class="card__name">Yirgacheffe</h3>
+              <p class="card__notes">Цитрус · жасмин · мёд</p>
+              <div class="card__footer">
+                <span class="card__price">890 <span class="card__currency">₽</span></span>
+                <span class="card__weight">250 г</span>
+              </div>
+            </div>
+          </article>
+
+          <article class="card" style="--delay: 0.1s">
+            <div class="card__image-wrap">
+              <img class="card__image" src="https://images.unsplash.com/photo-1495474472287-4d71bcdd2085?w=600&q=80" alt="Колумбия Supremo" width="600" height="600" loading="lazy">
+              <div class="card__overlay">
+                <button class="btn btn--primary btn--sm card__btn" type="button">В корзину</button>
+              </div>
+            </div>
+            <div class="card__body">
+              <div class="card__meta">
+                <span class="card__origin">Колумбия</span>
+                <span class="card__roast card__roast--medium">Средняя</span>
+              </div>
+              <h3 class="card__name">Supremo</h3>
+              <p class="card__notes">Карамель · орех · какао</p>
+              <div class="card__footer">
+                <span class="card__price">750 <span class="card__currency">₽</span></span>
+                <span class="card__weight">250 г</span>
+              </div>
+            </div>
+          </article>
+
+          <article class="card" style="--delay: 0.15s">
+            <div class="card__badge card__badge--new">Новинка</div>
+            <div class="card__image-wrap">
+              <img class="card__image" src="https://images.unsplash.com/photo-1514432324607-a09d9b4aefdd?w=600&q=80" alt="Бразилия Santos" width="600" height="600" loading="lazy">
+              <div class="card__overlay">
+                <button class="btn btn--primary btn--sm card__btn" type="button">В корзину</button>
+              </div>
+            </div>
+            <div class="card__body">
+              <div class="card__meta">
+                <span class="card__origin">Бразилия</span>
+                <span class="card__roast card__roast--medium">Средняя</span>
+              </div>
+              <h3 class="card__name">Santos</h3>
+              <p class="card__notes">Шоколад · миндаль · сливки</p>
+              <div class="card__footer">
+                <span class="card__price">680 <span class="card__currency">₽</span></span>
+                <span class="card__weight">250 г</span>
+              </div>
+            </div>
+          </article>
+
+          <article class="card" style="--delay: 0.2s">
+            <div class="card__image-wrap">
+              <img class="card__image" src="https://images.unsplash.com/photo-1447933601403-0c6688de566e?w=600&q=80" alt="Кения AA" width="600" height="600" loading="lazy">
+              <div class="card__overlay">
+                <button class="btn btn--primary btn--sm card__btn" type="button">В корзину</button>
+              </div>
+            </div>
+            <div class="card__body">
+              <div class="card__meta">
+                <span class="card__origin">Кения</span>
+                <span class="card__roast card__roast--light">Светлая</span>
+              </div>
+              <h3 class="card__name">Kenya AA</h3>
+              <p class="card__notes">Смородина · виноград · специи</p>
+              <div class="card__footer">
+                <span class="card__price">920 <span class="card__currency">₽</span></span>
+                <span class="card__weight">250 г</span>
+              </div>
+            </div>
+          </article>
+
+          <article class="card" style="--delay: 0.25s">
+            <div class="card__image-wrap">
+              <img class="card__image" src="https://images.unsplash.com/photo-1511920170033-f8396924c348?w=600&q=80" alt="Гватемала Antigua" width="600" height="600" loading="lazy">
+              <div class="card__overlay">
+                <button class="btn btn--primary btn--sm card__btn" type="button">В корзину</button>
+              </div>
+            </div>
+            <div class="card__body">
+              <div class="card__meta">
+                <span class="card__origin">Гватемала</span>
+                <span class="card__roast card__roast--medium">Средняя</span>
+              </div>
+              <h3 class="card__name">Antigua</h3>
+              <p class="card__notes">Яблоко · ваниль · дымок</p>
+              <div class="card__footer">
+                <span class="card__price">810 <span class="card__currency">₽</span></span>
+                <span class="card__weight">250 г</span>
+              </div>
+            </div>
+          </article>
+
+          <article class="card" style="--delay: 0.3s">
+            <div class="card__badge">−15%</div>
+            <div class="card__image-wrap">
+              <img class="card__image" src="https://images.unsplash.com/photo-1461023058943-07fcbe16d735?w=600&q=80" alt="Индонезия Sumatra" width="600" height="600" loading="lazy">
+              <div class="card__overlay">
+                <button class="btn btn--primary btn--sm card__btn" type="button">В корзину</button>
+              </div>
+            </div>
+            <div class="card__body">
+              <div class="card__meta">
+                <span class="card__origin">Индонезия</span>
+                <span class="card__roast card__roast--dark">Тёмная</span>
+              </div>
+              <h3 class="card__name">Sumatra</h3>
+              <p class="card__notes">Земля · травы · пряности</p>
+              <div class="card__footer">
+                <span class="card__price">640 <span class="card__currency">₽</span></span>
+                <span class="card__weight">250 г</span>
+              </div>
+            </div>
+          </article>
+
+          <article class="card" style="--delay: 0.35s">
+            <div class="card__image-wrap">
+              <img class="card__image" src="https://images.unsplash.com/photo-1498804103079-a6351b05096b?w=600&q=80" alt="Коста-Рика Tarrazu" width="600" height="600" loading="lazy">
+              <div class="card__overlay">
+                <button class="btn btn--primary btn--sm card__btn" type="button">В корзину</button>
+              </div>
+            </div>
+            <div class="card__body">
+              <div class="card__meta">
+                <span class="card__origin">Коста-Рика</span>
+                <span class="card__roast card__roast--light">Светлая</span>
+              </div>
+              <h3 class="card__name">Tarrazu</h3>
+              <p class="card__notes">Апельсин · мёд · цветы</p>
+              <div class="card__footer">
+                <span class="card__price">870 <span class="card__currency">₽</span></span>
+                <span class="card__weight">250 г</span>
+              </div>
+            </div>
+          </article>
+
+          <article class="card" style="--delay: 0.4s">
+            <div class="card__badge card__badge--new">Лимит</div>
+            <div class="card__image-wrap">
+              <img class="card__image" src="https://images.unsplash.com/photo-1509042239860-f550ce710b93?w=600&q=80" alt="Панама Geisha" width="600" height="600" loading="lazy">
+              <div class="card__overlay">
+                <button class="btn btn--primary btn--sm card__btn" type="button">В корзину</button>
+              </div>
+            </div>
+            <div class="card__body">
+              <div class="card__meta">
+                <span class="card__origin">Панама</span>
+                <span class="card__roast card__roast--light">Светлая</span>
+              </div>
+              <h3 class="card__name">Geisha</h3>
+              <p class="card__notes">Бергамот · персик · жасмин</p>
+              <div class="card__footer">
+                <span class="card__price">1 490 <span class="card__currency">₽</span></span>
+                <span class="card__weight">250 г</span>
+              </div>
+            </div>
+          </article>
+        </div>
+
+        <div class="catalog__cta">
+          <a href="#" class="btn btn--outline btn--lg">Показать все сорта</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer__inner">
+      <p class="footer__copy">© 2026 Aroma House. Свежая обжарка с любовью.</p>
+      <div class="footer__links">
+        <a href="#" class="footer__link">Instagram</a>
+        <a href="#" class="footer__link">Telegram</a>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>
